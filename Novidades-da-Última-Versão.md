@@ -1,4 +1,4 @@
-- [**-Versão Inicial***](#-versão-inicial)
+- [**Versão Inicial***](#-versão-inicial)
 
 # **Versão Inicial***
 * Plataforma de gestão;  
