@@ -1,6 +1,6 @@
-- [**Versão Inicial***](#-versão-inicial)
+- [**-Versão Inicial***](#-versão-inicial)
 
-# **Versão Inicial***
+# **-Versão Inicial*** 
 * Plataforma de gestão;  
 * Plataforma Multi-Dispositivos – possibilidade de utilização de diferentes tipos de rastreadores;  
 * Possibilidade de configurar Franquias / Filiais;  
