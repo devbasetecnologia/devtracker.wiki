@@ -1,4 +1,4 @@
-Bem vindo à Wiki do DevTracker!
+## Bem vindo à Wiki do DevTracker!
 
 O DevTracker é uma plataforma de rastreamento para empresas que já atuam, ou que pretendem atuar na área de rastreamento veicular e de ativos.
 
