@@ -8,21 +8,21 @@
 - **Dashboards**  
 [Geral](https://github.com/devbasetecnologia/devtracker/wiki/Dashboard-Geral) 
 
-- [**Ver Mapa**]()
+- [**Ver Mapa**](https://github.com/devbasetecnologia/devtracker/wiki/Ver-Mapa)
 
-- [**Cadastros**]()  
-[Meus Dados]()  
-[Dados Plataforma]()  
-[Administradores]()  
-[Filiais]()  
-[Cadastro Simples]()  
-[**Cadastros Detalhados**]()  
---[Clientes]()  
---[Motoristas]()  
---[Grupos]()  
---[Dispositivos]()  
---[Tipos de Veículos]()  
---[Veículos]()  
+- **Cadastros**  
+[Meus Dados](https://github.com/devbasetecnologia/devtracker/wiki/Meus-Dados)  
+[Dados Plataforma](https://github.com/devbasetecnologia/devtracker/wiki/Dados-Plataforma)  
+[Administradores](https://github.com/devbasetecnologia/devtracker/wiki/Administradores)  
+[Filiais](https://github.com/devbasetecnologia/devtracker/wiki/Filiais)  
+[Cadastro Simples](https://github.com/devbasetecnologia/devtracker/wiki/Cadastro-Simples)  
+**Cadastros Detalhados**  
+--[Clientes](https://github.com/devbasetecnologia/devtracker/wiki/Clientes)  
+--[Motoristas](https://github.com/devbasetecnologia/devtracker/wiki/Motoristas)  
+--[Grupos](https://github.com/devbasetecnologia/devtracker/wiki/Grupos)  
+--[Dispositivos](https://github.com/devbasetecnologia/devtracker/wiki/Dispositivos)  
+--[Tipos de Veículos](https://github.com/devbasetecnologia/devtracker/wiki/Tipos-de-Ve%C3%ADculos)  
+--[Veículos](https://github.com/devbasetecnologia/devtracker/wiki/Veiculos)  
 
 - [**Regras**]()  
 [Tipos]()  
