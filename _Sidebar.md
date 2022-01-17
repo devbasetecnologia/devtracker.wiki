@@ -8,3 +8,11 @@
 - [**Dashboards**]()  
 [Geral]() 
 
+- [**Ver Mapa**]()
+
+- [**Cadastros**]()
+[Meus Dados]()
+
+- [**Regras**]()
+[Tipos]()
+[Cadastrar]()
