@@ -1,0 +1,1 @@
+## Configurações - Política e Termos de uso
