@@ -18,3 +18,27 @@
 [Cadastrar]()  
 
 - [**Perímetros**]()  
+
+- [**Violações**]()  
+
+- [**Relatórios**]()  
+
+- [**Config. Dispositivo**]()  
+[Bloquear/Ancorar]()  
+[Alterações Dispositivos]() 
+[Comando Config. Dispositivos]() 
+
+- [**Faturas**]()  
+[Fatura Clientes]()  
+
+- [**SAC**]()  
+
+- [**Configurações**]()  
+[Sistema]()  
+[APIs/Integrações]()  
+[SMTP]()  
+[Template de Mensagens]()  
+[Política e Termo de Uso]()  
+
+- [**Config. Permissões**]()  
+[Cadastrar Perfil]()  
