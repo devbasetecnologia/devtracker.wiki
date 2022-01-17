@@ -24,35 +24,35 @@
 --[Tipos de Veículos](https://github.com/devbasetecnologia/devtracker/wiki/Tipos-de-Ve%C3%ADculos)  
 --[Veículos](https://github.com/devbasetecnologia/devtracker/wiki/Veiculos)  
 
-- [**Regras**]()  
-[Tipos]()  
-[Cadastrar]()  
+- **Regras**  
+[Tipos](https://github.com/devbasetecnologia/devtracker/wiki/Tipos-de-Regras)  
+[Cadastrar](https://github.com/devbasetecnologia/devtracker/wiki/Cadastrar-Regras)  
 
-- [**Perímetros**]()  
+- [**Perímetros**](https://github.com/devbasetecnologia/devtracker/wiki/Perimetros)  
 
-- [**Violações**]()  
+- [**Violações**](https://github.com/devbasetecnologia/devtracker/wiki/Viola%C3%A7%C3%B5es)  
 
-- [**Relatórios**]()  
+- [**Relatórios**](https://github.com/devbasetecnologia/devtracker/wiki/Relatorios)  
 
-- [**Config. Dispositivo**]()  
-[Bloquear/Ancorar]()  
-[Alterações Dispositivos]()  
-[Comando Config. Dispositivos]() 
+- **Config. Dispositivo**  
+[Bloquear/Ancorar](https://github.com/devbasetecnologia/devtracker/wiki/Bloquear-Ancorar)  
+[Alterações Dispositivos](https://github.com/devbasetecnologia/devtracker/wiki/Altera%C3%A7%C3%B5es-Dispositivos)  
+[Comando Config. Dispositivos](https://github.com/devbasetecnologia/devtracker/wiki/Comandos-Configura%C3%A7%C3%A3o-Dispositivos) 
 
-- [**Faturas**]()  
-[Fatura Clientes]()  
+- **Faturas**  
+[Fatura Clientes](https://github.com/devbasetecnologia/devtracker/wiki/Fatura-Clientes)  
 
-- [**SAC**]()  
+- [**SAC**](https://github.com/devbasetecnologia/devtracker/wiki/SAC)  
 
-- [**Configurações**]()  
-[Sistema]()  
+- **Configurações**  
+[Sistema](https://github.com/devbasetecnologia/devtracker/wiki/Configura%C3%A7%C3%B5es-Sistema)  
 [**APIs/Integrações**]()  
---[API Pagamentos]()  
---[SMS API]()  
---[Configurações Maps]()  
-[SMTP]()  
-[Template de Mensagens]()  
-[Política e Termo de Uso]()  
+--[API Pagamentos](https://github.com/devbasetecnologia/devtracker/wiki/API-Pagamentos)  
+--[SMS API](https://github.com/devbasetecnologia/devtracker/wiki/SMS-API)  
+--[Configurações Maps](https://github.com/devbasetecnologia/devtracker/wiki/Configura%C3%A7%C3%B5es-Maps)  
+[SMTP](https://github.com/devbasetecnologia/devtracker/wiki/Configura%C3%A7%C3%B5es-SMTP)  
+[Template de Mensagens](https://github.com/devbasetecnologia/devtracker/wiki/Template-de-Mensagens)  
+[Política e Termo de Uso](https://github.com/devbasetecnologia/devtracker/wiki/Politica-e-Termos-de-uso)  
 
-- [**Config. Permissões**]()  
-[Cadastrar Perfil]()  
+- **Config. Permissões**  
+[Cadastrar Perfil](https://github.com/devbasetecnologia/devtracker/wiki/Cadastrar-Perfil)  
