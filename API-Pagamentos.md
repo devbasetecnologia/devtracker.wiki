@@ -1,1 +1,1 @@
-## Configurações Sistema - APIs/Integrações - API Pagamentos
+## Configurações - APIs/Integrações - API Pagamentos
