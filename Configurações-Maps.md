@@ -1,1 +1,1 @@
-## Configurações Sistema - APIs/Integrações - Configurações Maps
+## Configurações - APIs/Integrações - Configurações Maps
