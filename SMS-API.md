@@ -1,1 +1,1 @@
-## Configurações Sistema - APIs/Integrações - SMS API
+## Configurações - APIs/Integrações - SMS API
