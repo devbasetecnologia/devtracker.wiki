@@ -16,7 +16,7 @@
 [Administradores](https://github.com/devbasetecnologia/devtracker/wiki/Administradores)  
 [Filiais](https://github.com/devbasetecnologia/devtracker/wiki/Filiais)  
 [Cadastro Simples](https://github.com/devbasetecnologia/devtracker/wiki/Cadastro-Simples)  
-**Cadastros Detalhados**  
+- **Cadastros Detalhados**  
 --[Clientes](https://github.com/devbasetecnologia/devtracker/wiki/Clientes)  
 --[Motoristas](https://github.com/devbasetecnologia/devtracker/wiki/Motoristas)  
 --[Grupos](https://github.com/devbasetecnologia/devtracker/wiki/Grupos)  
