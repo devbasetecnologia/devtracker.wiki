@@ -14,5 +14,7 @@
 [Meus Dados]()
 
 - [**Regras**]()  
-[Tipos]()
-[Cadastrar]()
+[Tipos]()  
+[Cadastrar]()  
+
+- [**Perímetros**]()  
