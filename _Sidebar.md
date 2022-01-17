@@ -11,7 +11,12 @@
 - [**Ver Mapa**]()
 
 - [**Cadastros**]()  
-[Meus Dados]()
+[Meus Dados]()  
+[Dados Plataforma]()  
+[Administradores]()  
+[Filiais]()  
+[Cadastro Simples]()  
+[Cadastros Detalhados]()  
 
 - [**Regras**]()  
 [Tipos]()  
@@ -25,7 +30,7 @@
 
 - [**Config. Dispositivo**]()  
 [Bloquear/Ancorar]()  
-[Alterações Dispositivos]() 
+[Alterações Dispositivos]()  
 [Comando Config. Dispositivos]() 
 
 - [**Faturas**]()  
