@@ -1,0 +1,1 @@
+## Configurações Sistema - APIs/Integrações - SMS API
