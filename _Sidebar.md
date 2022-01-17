@@ -10,9 +10,9 @@
 
 - [**Ver Mapa**]()
 
-- [**Cadastros**]()
+- [**Cadastros**]()  
 [Meus Dados]()
 
-- [**Regras**]()
+- [**Regras**]()  
 [Tipos]()
 [Cadastrar]()
