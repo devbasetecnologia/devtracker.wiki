@@ -1,0 +1,1 @@
+## Configurações - Funções em Lote
