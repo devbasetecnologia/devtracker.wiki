@@ -4,19 +4,19 @@
 
 1-**Id:**
 
-2-
+2-**Data/Hora do cadastro:**
 
-3-
+3-**Nome:**
 
-4-
+4-**Fuso/Horário:**
 
-5-
+5-**Telefone:**
 
-6-
+6-**E-mail:**
 
-7-
+7-**Gravar:**
 
-8-
+8-**Filiais:**
 
 
 
