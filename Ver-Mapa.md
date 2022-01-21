@@ -34,7 +34,7 @@ Acesse o menu "Ver Mapa", para acessar a tela com as informações conforme imag
 12-**Marcador de veículo:**
 
 
-![image](https://user-images.githubusercontent.com/73498763/150552036-cabef39b-e12d-4f43-b73a-f834babe4cc6.png)
+![image](https://user-images.githubusercontent.com/73498763/150587714-2b8bab8b-1525-490f-b13e-3fe922896584.png)
 
 
 
