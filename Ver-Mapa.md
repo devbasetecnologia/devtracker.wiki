@@ -6,7 +6,8 @@ Trata-se da tela onde é possível verificar o mapa e os veículos rastreados, A
 
 Acesse o menu "Ver Mapa", para acessar a tela com as informações conforme imagem abaixo:
 
-![image](https://user-images.githubusercontent.com/73498763/150546120-c1fff9db-3b5f-4c97-bde2-650055602991.png)
+![image](https://user-images.githubusercontent.com/73498763/150586947-9997c9fa-c4f1-43d3-8c5e-63bde7d37ef9.png)
+
 
 1- **Filial:** Utilize esse filtro, para visualizar os veículos que estejam definidos para na Filial em questão.
 
