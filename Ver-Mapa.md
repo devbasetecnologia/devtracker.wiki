@@ -8,7 +8,7 @@ Acesse o menu "Ver Mapa", para acessar a tela com as informações conforme imag
 
 ![image](https://user-images.githubusercontent.com/73498763/150546120-c1fff9db-3b5f-4c97-bde2-650055602991.png)
 
-1- **Filial:** Utilize esse filtro, para visualizar os prestadores que estejam definidos para na Filial em questão.
+1- **Filial:** Utilize esse filtro, para visualizar os veículos que estejam definidos para na Filial em questão.
 
 2- **Filtrar clientes:**
 
