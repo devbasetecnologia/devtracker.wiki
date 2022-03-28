@@ -9,23 +9,23 @@
 
 3-**Nome:**Digite nesse campo o nome que foi definido para cadastrar esse adm (ex.: Suporte, Cliente, ...), não utilize nomes já existentes para evitar confusão.
 
-4-**Documento:**
+4-**Documento:**Documento do adm 
 
-5-**E-mail:**
+5-**E-mail:**e-mail para qual será enviada as informações de acesso 
 
-6-**Status:**
+6-**Status:**definir se o administrador será Ativo ou Inativo 
 
-7-**Filial:**
+7-**Filial:**Caso queira que o administrador tenha uma especifica 
 
-8-**Filtrar clientes:**
+8-**Filtrar clientes:**Informar nome ou documento para filtrar campo de seleção de cliente 
 
-9-**Clientes:**
+9-**Clientes:**Selecionar o cliente desejado 
 
-10-**Perfil:**
+10-**Perfil:**O tipo do perfil que esse administrador será 
 
-11-**Senha (Opicional):**
+11-**Senha (Opicional):** senha para login do administrador
 
-12-**Gravar:**
+12-**Gravar:** Após preencher bastar gravar para salvar o cadastro 
 
 13-**Administradores:** 
 
